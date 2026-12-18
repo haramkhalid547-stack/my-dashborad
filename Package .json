@@ -1,0 +1,9 @@
+{
+  "name": "my-dashboard",
+  "version": "1.0.0",
+  "description": "Node.js Dashboard Project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
